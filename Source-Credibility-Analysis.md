@@ -227,3 +227,10 @@ Currently, the importances for each metric are the following:
 As expected, the aforementioned weights or importances must be normalized between 0 and 1 and must sum up 1 to build a final probabilistic score. To do so, we again employed a Gaussian distribution for obtaining the weights in the aforementioned specific order.
 
 ![](https://github.com/fandangOrg/fandango/blob/master/documentation/analyzers/social_graph_analyzer/images/score_publisher.PNG)
+
+## Relevance
+
+Another important parameter to be considered when providing any kind of score is its "relevance" or confidence. More specifically, the idea is not only producing a metric to indicate the credibility of the source but also the confidence of such score. In order to generate this relevance score, we are considering the following equation:
+
+![](https://github.com/fandangOrg/fandango/blob/master/documentation/analyzers/social_graph_analyzer/images/eq_relevance.gift)
+
