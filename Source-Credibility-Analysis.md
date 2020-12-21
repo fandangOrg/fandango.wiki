@@ -234,3 +234,4 @@ Another important parameter to be considered when providing any kind of score is
 
 ![](https://github.com/fandangOrg/fandango/blob/master/documentation/analyzers/social_graph_analyzer/images/eq_relevance.gif)
 
+where the alpha parameter is 0.20 and x is the total articles that have been analysed by the publisher. Of course this metric can be modified using any other input parameter that is is desired.
